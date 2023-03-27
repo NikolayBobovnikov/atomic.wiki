@@ -16,11 +16,16 @@
 
 `./standalone -i input.txt -o output.txt -c pipeline.yml`
 
-### 4. Пример обработки данных:
+### 4. Пример файла настроек:
+
+![image](https://user-images.githubusercontent.com/9005307/227887821-6c53b627-75aa-43c8-84a3-90a0835b1661.png)
+
+
+### 5. Пример обработки данных настроенным на этом файле конвейером:
 
 ![image](https://user-images.githubusercontent.com/9005307/227885357-692f4905-b645-42e1-97a5-c315564d7f9f.png)
 
-### 5. Пример лога (в консоли) на этих данных:
+### 6. Пример лога (в консоли) на этих данных:
 
 ![image](https://user-images.githubusercontent.com/9005307/227886960-8dba1a92-b11e-4fb0-8285-9b7b43c48515.png)
 
